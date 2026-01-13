@@ -137,14 +137,6 @@ For production deployment, ensure:
 5. **HTTPS** is enabled (recommended)
 6. **Firewall** rules are configured
 
-## 📚 API Documentation
-
-Once running, access the interactive API documentation:
-
-- **Swagger UI**: http://localhost:8000/api/docs/
-- **ReDoc**: http://localhost:8000/api/redoc/
-- **OpenAPI Schema**: http://localhost:8000/api/schema/
-
 ### API Endpoints
 
 #### Authentication
@@ -394,18 +386,6 @@ docker-compose logs -f web
 - Add docstrings to functions and classes
 - Write meaningful tests
 - Keep security in mind
-
-## 📄 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-## 📞 Support
-
-For support and questions:
-
-- **Documentation**: Check the API docs at `/api/docs/`
-- **Issues**: Create an issue on GitHub
-- **Email**: support@taskscope.com
 
 ---
 
